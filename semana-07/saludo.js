@@ -8,3 +8,11 @@ function saludo(nombre) {
     return `Buenas noches ${nombre}!`;
   }
 }
+
+function validarNombre(nombre) {
+  if (nombre.trim() !== "") {
+    return true;
+  } else {
+    return false;
+  }
+}

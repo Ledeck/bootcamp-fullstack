@@ -1,0 +1,10 @@
+function saludo(nombre) {
+  const hora = new Date(Date.now()).getHours();
+  if (hora < 12) {
+    return `Buen día ${nombre}!`;
+  } else if (hora < 19) {
+    return `Buenas tardes ${nombre}!`;
+  } else {
+    return `Buenas noches ${nombre}!`;
+  }
+}

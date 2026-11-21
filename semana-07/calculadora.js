@@ -1,5 +1,5 @@
 function sumar(a, b) {
-  // Versión main
+  // Versiones main y fix conciliadas.
   return a + b;
 }
 

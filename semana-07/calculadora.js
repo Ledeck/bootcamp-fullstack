@@ -1,4 +1,5 @@
 function sumar(a, b) {
+  // Versión fix
   return a + b;
 }
 
